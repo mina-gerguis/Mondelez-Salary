@@ -6,7 +6,7 @@ const TYPES = [
     { value: 'normal', label: 'يوم طبيعي', hours: 8, meal: 45, cls: 't-normal', icon: '☀️' },
     { value: 'overtime', label: '12 ساعة', hours: 12, meal: 90, cls: 't-overtime', icon: '🕐' },
     { value: 'extra', label: 'يوم إضافي', hours: 8, meal: 45, cls: 't-extra', icon: '⭐' },
-    { value: 'extra-overtime', label: 'يوم إضافي 12 ساعة', hours: 12, meal: 90, cls: 't-extra-overtime', icon: '⚡' },
+    { value: 'extra-overtime', label: 'يوم إضافي 12', hours: 12, meal: 90, cls: 't-extra-overtime', icon: '⚡' },
     { value: 'holiday', label: 'إجازة', hours: 0, meal: 0, cls: 't-holiday', icon: '🌴' },
     { value: 'stop', label: 'توقف', hours: 0, meal: 0, cls: 't-stop', icon: '🚦' }
 ];
